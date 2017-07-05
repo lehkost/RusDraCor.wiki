@@ -4,5 +4,6 @@
 * We would usually attribute the corresponding gender to voices, if it's clear who they belong to. If not, we'd attribute an UNKNOWN gender. (examples?)
 * we extract *speech acts*, not mere occurrences – example: the blind old man (старик) in the first scene of *Mocart i Sal'eri* doesn't show up in our network graph; he plays his violin, but doesn't speak
 * Regarding the identity of characters, see Mayakovsky's _[Banya](https://github.com/lehkost/RusDraCor/blob/master/tei/Majakovskij_-_Banja_-_ilibrary.xml)_, 3rd act: "[Режиссер:] Товарищ Велосипедкин, умоляю вас, не устраивайте скандала! Он же ж не из пьесы. Он просто похож, и умоляю вас, чтоб они не догадались."
+* A nice example for the impossibility of formalising abstract characters: "Странно: мне жаль, что никто не заметил честного лица, бывшего в моей пьесе. Да, было одно честное, благородное лицо, действовавшее в нем во все продолжение ее. Это честное, благородное лицо был – *смех*." (Gogol', [Leaving the Theatre](https://github.com/lehkost/RusDraCor/blob/master/tei/Gogol_-_Teatralnyi_razezd_-_ilibrary.xml))
 * ...
 
